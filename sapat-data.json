@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "exportedAt": "2026-11-29T08:13:00.631Z",
+  "exportedAt": "2026-11-29T08:16:09.159Z",
   "exportedBy": "SAPAT",
-  "month": "December 2026",
+  "month": "November 2026",
   "data": [
     {
       "id": 1,
@@ -3697,6 +3697,94 @@
       "data": {
         "December": 6620.84
       }
+    },
+    {
+      "id": 443,
+      "cat": "LEISURE",
+      "item": "Ilay's Gift",
+      "channel": "BPI",
+      "date": "26",
+      "cutoff": "2nd",
+      "data": {
+        "November": 11809.38
+      }
+    },
+    {
+      "id": 444,
+      "cat": "LEISURE",
+      "item": "Ales's Gift",
+      "channel": "BPI",
+      "date": "26",
+      "cutoff": "2nd",
+      "data": {
+        "November": 1495
+      }
+    },
+    {
+      "id": 445,
+      "cat": "LEISURE",
+      "item": "Francis' Gift",
+      "channel": "BPI",
+      "date": "26",
+      "cutoff": "2nd",
+      "data": {
+        "November": 5391
+      }
+    },
+    {
+      "id": 446,
+      "cat": "LEISURE",
+      "item": "Gab's Gift",
+      "channel": "BPI",
+      "date": "26",
+      "cutoff": "2nd",
+      "data": {
+        "November": 5000
+      }
+    },
+    {
+      "id": 447,
+      "cat": "LEISURE",
+      "item": "Junco's Gift",
+      "channel": "BPI",
+      "date": "26",
+      "cutoff": "2nd",
+      "data": {
+        "November": 6776
+      }
+    },
+    {
+      "id": 448,
+      "cat": "LEISURE",
+      "item": "Lex's Gift",
+      "channel": "BPI",
+      "date": "26",
+      "cutoff": "2nd",
+      "data": {
+        "November": 6499
+      }
+    },
+    {
+      "id": 449,
+      "cat": "LEISURE",
+      "item": "Rexele's Gift",
+      "channel": "BPI",
+      "date": "26",
+      "cutoff": "2nd",
+      "data": {
+        "November": 3276
+      }
+    },
+    {
+      "id": 450,
+      "cat": "LEISURE",
+      "item": "Nat's Gift",
+      "channel": "BPI",
+      "date": "26",
+      "cutoff": "2nd",
+      "data": {
+        "November": 4850
+      }
     }
   ],
   "paid": {
@@ -4529,23 +4617,39 @@
     "October 2026_102_debt2": true,
     "December 2026_64_ut": true,
     "December 2026_330_1st": true,
-    "December 2026_4_1st": true
+    "December 2026_4_1st": true,
+    "November 2026_444_ls": true,
+    "November 2026_445_ls": true,
+    "November 2026_446_ls": true,
+    "November 2026_443_ls": true,
+    "November 2026_447_ls": true,
+    "November 2026_448_ls": true,
+    "November 2026_450_ls": true,
+    "November 2026_449_ls": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
+    "cmt_448_ls_cmt_November": "\"Perfume\"",
     "cmt_433_ls_cmt_November": "\"Pink Tulip Flowers\"",
     "cmt_8_1st_June": "\"June 12 pick up\"",
     "cmt_330_1st_July": "\"July 13 - 17\"",
+    "cmt_443_ls_cmt_November": "\"Nike Air Force 1 Mid Supreme White\"",
     "cmt_431_ls_cmt_November": "\"Cole Hann Shoes\"",
     "cmt_430_ls_cmt_November": "\"Spicebomb Perfume\"",
+    "cmt_450_ls_cmt_November": "\"18in1 Pressure Cooker\"",
     "cmt_9_2nd_June": "\"June 29 Delivered\"",
+    "cmt_445_ls_cmt_November": "\"Cole Hann Shoes\"",
     "cmt_8_1st_September": "\"Dry Cleaning + 440\"",
+    "cmt_449_ls_cmt_November": "\"Pink Tulip Flowers Boquet\"",
     "cmt_434_ls_cmt_November": "\"Pefrume\"",
     "cmt_432_ls_cmt_November": "\"Perfume\"",
+    "cmt_446_ls_cmt_November": "\"Perfume\"",
     "cmt_313_d_debt2_September": "\"Closed\"",
     "cmt_438_ls_cmt_November": "\"Sun 28 Feb 2027 7:30PM\"",
     "cmt_435_ls_cmt_November": "\"Sunnies Flask\"",
     "cmt_401_d_debt2_October": "\"Laptop\"",
+    "cmt_444_ls_cmt_November": "\"Sunnies Flask\"",
+    "cmt_447_ls_cmt_November": "\"Perfume\"",
     "cmt_390_2nd_October": "\"Oct 19 - 29\"",
     "cmt_4_1st_July": "\"July 6 - 10\"",
     "cmt_436_ls_cmt_November": "\"Nike Air Force 1 Mid Supreme\""
