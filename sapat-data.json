@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-11-29T08:16:09.159Z",
+  "exportedAt": "2026-11-29T08:30:59.624Z",
   "exportedBy": "SAPAT",
   "month": "November 2026",
   "data": [
@@ -1156,7 +1156,7 @@
       "ada": "Yes",
       "action": "Keep",
       "subtype": "Health & Fitness",
-      "paymentTerms": "Monthly",
+      "paymentTerms": "Annual",
       "cutoff": "2nd",
       "data": {
         "June": 149,
@@ -1169,7 +1169,7 @@
         "August": 149,
         "September": 149,
         "October": 149,
-        "November": 149,
+        "November": 1190,
         "December": 149,
         "January 2027": 149,
         "February 2027": 149,
@@ -1421,21 +1421,7 @@
         "September": 1100,
         "October": 1100,
         "January": 1100,
-        "February": 1100,
-        "November": 1100,
-        "December": 1100,
-        "January 2027": 1100,
-        "February 2027": 1100,
-        "March 2027": 1100,
-        "April 2027": 1100,
-        "May 2027": 1100,
-        "June 2027": 1100,
-        "July 2027": 1100,
-        "August 2027": 1100,
-        "September 2027": 1100,
-        "October 2027": 1100,
-        "November 2027": 1100,
-        "December 2027": 1100
+        "February": 1100
       }
     },
     {
@@ -2408,21 +2394,7 @@
         "June": 350,
         "July": 350,
         "August": 350,
-        "October": 350,
-        "November": 350,
-        "December": 350,
-        "January 2027": 350,
-        "February 2027": 350,
-        "March 2027": 350,
-        "April 2027": 350,
-        "May 2027": 350,
-        "June 2027": 350,
-        "July 2027": 350,
-        "August 2027": 350,
-        "September 2027": 350,
-        "October 2027": 350,
-        "November 2027": 350,
-        "December 2027": 350
+        "October": 350
       }
     },
     {
@@ -4625,7 +4597,14 @@
     "November 2026_447_ls": true,
     "November 2026_448_ls": true,
     "November 2026_450_ls": true,
-    "November 2026_449_ls": true
+    "November 2026_449_ls": true,
+    "November 2026_74_subs": true,
+    "November 2026_324_subs": true,
+    "November 2026_75_subs": true,
+    "November 2026_370_subs": true,
+    "November 2026_318_subs": true,
+    "November 2026_357_subs": true,
+    "November 2026_325_subs": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
