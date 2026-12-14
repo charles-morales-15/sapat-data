@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T08:46:44.732Z",
+  "exportedAt": "2026-12-14T09:10:01.594Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -4665,7 +4665,24 @@
     "December 2026_429_debt1": true,
     "December 2026_454_debt1": true,
     "December 2026_63_ut": true,
-    "January 2027_62_ut": true
+    "January 2027_62_ut": true,
+    "November 2026_1_debt1": true,
+    "November 2026_2_debt2": true,
+    "November 2026_3_debt2": true,
+    "November 2026_4_debt1": true,
+    "November 2026_8_debt1": true,
+    "November 2026_9_debt2": true,
+    "November 2026_10_debt2": true,
+    "November 2026_76_subs": true,
+    "November 2026_328_subs": true,
+    "November 2026_330_debt1": true,
+    "November 2026_369_subs": true,
+    "November 2026_394_debt1": true,
+    "November 2026_400_ins": true,
+    "November 2026_407_debt2": true,
+    "November 2026_410_debt2": true,
+    "November 2026_420_debt1": true,
+    "November 2026_421_debt1": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
@@ -4684,8 +4701,8 @@
     "cmt_434_ls_cmt_November": "\"Pefrume\"",
     "cmt_432_ls_cmt_November": "\"Perfume\"",
     "cmt_446_ls_cmt_November": "\"Perfume\"",
-    "cmt_313_d_debt2_September": "\"Closed\"",
     "cmt_438_ls_cmt_November": "\"Sun 28 Feb 2027 7:30PM\"",
+    "cmt_313_d_debt2_September": "\"Closed\"",
     "cmt_435_ls_cmt_November": "\"Sunnies Flask\"",
     "cmt_401_d_debt2_October": "\"Laptop\"",
     "cmt_444_ls_cmt_November": "\"Sunnies Flask\"",
