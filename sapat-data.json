@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T08:16:41.486Z",
+  "exportedAt": "2026-12-14T08:18:54.107Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -3375,14 +3375,14 @@
       "subtype": "Credit Card",
       "item": "BPI CC Rewards",
       "channel": "BPI",
-      "date": "30",
+      "date": "14",
       "ada": "No",
-      "cutoff": "2nd",
+      "cutoff": "1st",
       "status": "On Time",
       "installments": 10,
-      "paid_inst": 0,
+      "paid_inst": 1,
       "balance": 27286.84,
-      "minPayment": 3000,
+      "minPayment": 17999.58,
       "data": {
         "December": 3000,
         "January 2027": 3000,
@@ -4640,7 +4640,8 @@
     "December 2026_352_debt1": true,
     "December 2026_453_debt1": true,
     "December 2026_40_ins": true,
-    "December 2026_41_ins": true
+    "December 2026_41_ins": true,
+    "December 2026_430_debt1": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
