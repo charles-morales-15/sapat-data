@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T07:55:18.339Z",
+  "exportedAt": "2026-12-14T07:59:36.719Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -1449,9 +1449,9 @@
       "cutoff": "1st",
       "status": "On Time",
       "installments": 6,
-      "paid_inst": 4,
+      "paid_inst": 5,
       "balance": 24977.3,
-      "minPayment": 5000,
+      "minPayment": 2495,
       "data": {
         "July": 5000,
         "August": 5000,
@@ -3023,10 +3023,11 @@
       "cutoff": "1st",
       "status": "On Time",
       "installments": 24,
-      "paid_inst": 0,
+      "paid_inst": 24,
       "balance": 16132.74,
       "minPayment": 16132.74,
-      "data": {
+      "data": {},
+      "_deletedOnFullPay": {
         "November": 10755.16,
         "December": 10755.16,
         "January 2027": 10755.16,
@@ -3041,8 +3042,7 @@
         "October 2027": 10755.16,
         "November 2027": 10755.16,
         "December 2027": 10755.16
-      },
-      "_deletedOnFullPay": {}
+      }
     },
     {
       "id": 414,
@@ -3081,16 +3081,17 @@
       "cat": "DEBT",
       "subtype": "Microloan",
       "item": "Lazada Fast Cash",
-      "channel": "Paymaya",
-      "date": "12",
+      "channel": "BPI",
+      "date": "14",
       "ada": "No",
       "cutoff": "1st",
       "status": "On Time",
       "installments": 0,
       "paid_inst": 0,
-      "balance": 2720.01,
-      "minPayment": 2720.01,
-      "data": {
+      "balance": 3490.68,
+      "minPayment": 3490.68,
+      "data": {},
+      "_deletedOnFullPay": {
         "November": 2720.01,
         "December": 2720.01,
         "January 2027": 2720.01,
@@ -3105,24 +3106,24 @@
         "October 2027": 2720.01,
         "November 2027": 2720.01,
         "December 2027": 2720.01
-      },
-      "_deletedOnFullPay": {}
+      }
     },
     {
       "id": 416,
       "cat": "DEBT",
       "subtype": "Microloan",
       "item": "Atome",
-      "channel": "Paymaya",
-      "date": "28",
+      "channel": "BPI",
+      "date": "14",
       "ada": "No",
-      "cutoff": "2nd",
+      "cutoff": "1st",
       "status": "On Time",
       "installments": 0,
       "paid_inst": 0,
-      "balance": 8707.93,
+      "balance": 10353.86,
       "minPayment": 8623.93,
-      "data": {
+      "data": {},
+      "_deletedOnFullPay": {
         "December": 8623.93,
         "January 2027": 8623.93,
         "February 2027": 8623.93,
@@ -3136,8 +3137,7 @@
         "October 2027": 8623.93,
         "November 2027": 8623.93,
         "December 2027": 8623.93
-      },
-      "_deletedOnFullPay": {}
+      }
     },
     {
       "id": 418,
@@ -3612,7 +3612,7 @@
       "cutoff": "1st",
       "status": "On Time",
       "installments": 12,
-      "paid_inst": 0,
+      "paid_inst": 1,
       "balance": 54159.96,
       "minPayment": 4513.33,
       "data": {
@@ -3732,6 +3732,25 @@
       "cutoff": "2nd",
       "data": {
         "November": 4850
+      }
+    },
+    {
+      "id": 451,
+      "cat": "DEBT",
+      "subtype": "Microloan",
+      "item": "ShopeePayLater",
+      "channel": "BPI",
+      "date": "14",
+      "ada": "No",
+      "cutoff": "1st",
+      "status": "On Time",
+      "installments": 1,
+      "paid_inst": 1,
+      "balance": 2500,
+      "minPayment": 2500,
+      "data": {},
+      "_deletedOnFullPay": {
+        "December": 2500
       }
     }
   ],
@@ -4570,7 +4589,13 @@
     "December 2026_1_1st": true,
     "December 2026_343_debt2": true,
     "December 2026_432_debt1": true,
-    "December 2026_431_debt1": true
+    "December 2026_431_debt1": true,
+    "December 2026_316_debt1": true,
+    "December 2026_413_debt1": true,
+    "December 2026_441_debt1": true,
+    "December 2026_451_debt1": true,
+    "December 2026_416_debt1": true,
+    "December 2026_415_debt1": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
