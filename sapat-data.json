@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T07:59:36.719Z",
+  "exportedAt": "2026-12-14T08:08:21.467Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -1913,10 +1913,11 @@
       "cutoff": "1st",
       "status": "On Time",
       "installments": 9,
-      "paid_inst": 5,
-      "balance": 4728.3099999999995,
-      "minPayment": 2836.95,
-      "data": {
+      "paid_inst": 9,
+      "balance": 7465.29,
+      "minPayment": 7465.29,
+      "data": {},
+      "_deletedOnFullPay": {
         "August": 945.68,
         "September": 945.68,
         "October": 945.68,
@@ -3056,7 +3057,7 @@
       "status": "On Time",
       "installments": 0,
       "paid_inst": 0,
-      "balance": 1564.11,
+      "balance": 9046.12,
       "minPayment": 1564.11,
       "data": {
         "November": 1564.11,
@@ -3751,6 +3752,25 @@
       "data": {},
       "_deletedOnFullPay": {
         "December": 2500
+      }
+    },
+    {
+      "id": 452,
+      "cat": "DEBT",
+      "subtype": "Microloan",
+      "item": "FidoPH",
+      "channel": "BPI",
+      "date": "14",
+      "ada": "No",
+      "cutoff": "1st",
+      "status": "On Time",
+      "installments": 1,
+      "paid_inst": 1,
+      "balance": 12069,
+      "minPayment": 12069,
+      "data": {},
+      "_deletedOnFullPay": {
+        "December": 12069
       }
     }
   ],
@@ -4595,7 +4615,10 @@
     "December 2026_441_debt1": true,
     "December 2026_451_debt1": true,
     "December 2026_416_debt1": true,
-    "December 2026_415_debt1": true
+    "December 2026_415_debt1": true,
+    "December 2026_414_debt1": true,
+    "December 2026_452_debt1": true,
+    "December 2026_352_debt1": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
