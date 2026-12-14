@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T08:10:57.160Z",
+  "exportedAt": "2026-12-14T08:13:55.315Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -4638,7 +4638,9 @@
     "December 2026_414_debt1": true,
     "December 2026_452_debt1": true,
     "December 2026_352_debt1": true,
-    "December 2026_453_debt1": true
+    "December 2026_453_debt1": true,
+    "December 2026_40_ins": true,
+    "December 2026_41_ins": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
