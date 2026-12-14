@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T09:25:32.291Z",
+  "exportedAt": "2026-12-14T11:54:53.431Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -3769,6 +3769,17 @@
         "December 2027": 149
       },
       "amount": 149
+    },
+    {
+      "id": 455,
+      "cat": "LEISURE",
+      "item": "Haze Gift (Zara Perfume)",
+      "channel": "BPI",
+      "date": "14",
+      "cutoff": "1st",
+      "data": {
+        "December": 5000
+      }
     }
   ],
   "paid": {
@@ -4642,7 +4653,8 @@
     "November 2026_421_debt1": true,
     "December 2026_394_1st": true,
     "December 2026_326_subs": true,
-    "December 2026_70_subs": true
+    "December 2026_70_subs": true,
+    "December 2026_455_ls": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
