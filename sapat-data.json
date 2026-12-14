@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T09:12:45.491Z",
+  "exportedAt": "2026-12-14T09:16:09.844Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -1422,20 +1422,7 @@
         "October": 1100,
         "January": 1100,
         "February": 1100,
-        "November": 1100,
-        "December": 1100,
-        "January 2027": 1100,
-        "February 2027": 1100,
-        "March 2027": 1100,
-        "April 2027": 1100,
-        "May 2027": 1100,
-        "June 2027": 1100,
-        "July 2027": 1100,
-        "August 2027": 1100,
-        "September 2027": 1100,
-        "October 2027": 1100,
-        "November 2027": 1100,
-        "December 2027": 1100
+        "November": 1100
       }
     },
     {
