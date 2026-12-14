@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T09:16:09.844Z",
+  "exportedAt": "2026-12-14T09:19:34.293Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -1169,20 +1169,7 @@
         "August": 149,
         "September": 149,
         "October": 149,
-        "November": 1190,
-        "December": 149,
-        "January 2027": 149,
-        "February 2027": 149,
-        "March 2027": 149,
-        "April 2027": 149,
-        "May 2027": 149,
-        "June 2027": 149,
-        "July 2027": 149,
-        "August 2027": 149,
-        "September 2027": 149,
-        "October 2027": 149,
-        "November 2027": 149,
-        "December 2027": 149
+        "November": 1190
       },
       "amount": 149
     },
@@ -1324,24 +1311,11 @@
         "September": 589,
         "October": 589,
         "November": 589,
-        "December": 589,
         "January": 589,
         "February": 589,
         "March": 589,
         "April": 589,
-        "May": 589,
-        "January 2027": 589,
-        "February 2027": 589,
-        "March 2027": 589,
-        "April 2027": 589,
-        "May 2027": 589,
-        "June 2027": 589,
-        "July 2027": 589,
-        "August 2027": 589,
-        "September 2027": 589,
-        "October 2027": 589,
-        "November 2027": 589,
-        "December 2027": 589
+        "May": 589
       }
     },
     {
@@ -1761,7 +1735,6 @@
         "September": 299,
         "October": 299,
         "November": 299,
-        "December": 299,
         "January": 299,
         "February": 299,
         "March": 299,
@@ -1769,19 +1742,7 @@
         "May": 299,
         "June": 299,
         "July": 299,
-        "August": 299,
-        "January 2027": 299,
-        "February 2027": 299,
-        "March 2027": 299,
-        "April 2027": 299,
-        "May 2027": 299,
-        "June 2027": 299,
-        "July 2027": 299,
-        "August 2027": 299,
-        "September 2027": 299,
-        "October 2027": 299,
-        "November 2027": 299,
-        "December 2027": 299
+        "August": 299
       }
     },
     {
@@ -3785,6 +3746,45 @@
       "_deletedOnFullPay": {
         "December": 12059.09
       }
+    },
+    {
+      "id": 318,
+      "cat": "SUBSCRIPTIONS",
+      "item": "Apple Fitness+",
+      "channel": "BPI",
+      "date": "28",
+      "ada": "Yes",
+      "action": "Keep",
+      "subtype": "Health & Fitness",
+      "paymentTerms": "Annual",
+      "cutoff": "2nd",
+      "data": {
+        "June": 149,
+        "January": 149,
+        "February": 149,
+        "March": 149,
+        "April": 149,
+        "May": 149,
+        "July": 149,
+        "August": 149,
+        "September": 149,
+        "October": 149,
+        "November": 1190,
+        "December": 149,
+        "January 2027": 149,
+        "February 2027": 149,
+        "March 2027": 149,
+        "April 2027": 149,
+        "May 2027": 149,
+        "June 2027": 149,
+        "July 2027": 149,
+        "August 2027": 149,
+        "September 2027": 149,
+        "October 2027": 149,
+        "November 2027": 149,
+        "December 2027": 149
+      },
+      "amount": 149
     }
   ],
   "paid": {
@@ -4657,7 +4657,9 @@
     "November 2026_410_debt2": true,
     "November 2026_420_debt1": true,
     "November 2026_421_debt1": true,
-    "December 2026_394_1st": true
+    "December 2026_394_1st": true,
+    "December 2026_326_subs": true,
+    "December 2026_70_subs": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
