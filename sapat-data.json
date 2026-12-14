@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T08:10:20.198Z",
+  "exportedAt": "2026-12-14T08:10:57.160Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -3772,6 +3772,25 @@
       "_deletedOnFullPay": {
         "December": 12069
       }
+    },
+    {
+      "id": 453,
+      "cat": "DEBT",
+      "subtype": "Personal",
+      "item": "Angelica Frances Pineda",
+      "channel": "BPI",
+      "date": "14",
+      "ada": "No",
+      "cutoff": "1st",
+      "status": "On Time",
+      "installments": 1,
+      "paid_inst": 1,
+      "balance": 15000,
+      "minPayment": 15000,
+      "data": {},
+      "_deletedOnFullPay": {
+        "December": 15000
+      }
     }
   ],
   "paid": {
@@ -4618,7 +4637,8 @@
     "December 2026_415_debt1": true,
     "December 2026_414_debt1": true,
     "December 2026_452_debt1": true,
-    "December 2026_352_debt1": true
+    "December 2026_352_debt1": true,
+    "December 2026_453_debt1": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
