@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T09:19:34.293Z",
+  "exportedAt": "2026-12-14T09:21:12.834Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -1172,22 +1172,6 @@
         "November": 1190
       },
       "amount": 149
-    },
-    {
-      "id": 319,
-      "cat": "SUBSCRIPTIONS",
-      "item": "Co-Star Personalized Astrology",
-      "channel": "Paymaya",
-      "date": "17",
-      "ada": "Yes",
-      "action": "Cut",
-      "subtype": "Educational",
-      "paymentTerms": "Annual",
-      "cutoff": "2nd",
-      "data": {
-        "December": 2990
-      },
-      "amount": 2990
     },
     {
       "id": 320,
@@ -3809,7 +3793,6 @@
     "June 2026_310_debt1": true,
     "June 2026_311_debt1": true,
     "June 2026_42_ins": true,
-    "December 2026_319_subs": true,
     "December 2026_322_subs": true,
     "March 2026_327_subs": true,
     "February 2026_63_ut": true,
