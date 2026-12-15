@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-15T07:37:58.956Z",
+  "exportedAt": "2026-12-15T07:38:04.934Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -3254,21 +3254,9 @@
       "subtype": "Food & Grocery",
       "date": "12",
       "data": {
-        "November": 9659.88,
-        "December": 9659.88,
-        "January 2027": 9659.88,
-        "February 2027": 9659.88,
-        "March 2027": 9659.88,
-        "April 2027": 9659.88,
-        "May 2027": 9659.88,
-        "June 2027": 9659.88,
-        "July 2027": 9659.88,
-        "August 2027": 9659.88,
-        "September 2027": 9659.88,
-        "October 2027": 9659.88,
-        "November 2027": 9659.88,
-        "December 2027": 9659.88
-      }
+        "November": 9659.88
+      },
+      "_endAfter": 10
     },
     {
       "id": 422,
@@ -4729,6 +4717,13 @@
       "end": 10,
       "skip": [],
       "item": "Zara"
+    },
+    "421": {
+      "ts": 1797320279895,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "Whey Protein (iHerb)"
     },
     "429": {
       "ts": 1797320276455,
