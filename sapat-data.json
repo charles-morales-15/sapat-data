@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-15T07:37:47.334Z",
+  "exportedAt": "2026-12-15T07:37:58.956Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -3240,21 +3240,9 @@
       "subtype": "Clothing",
       "date": "12",
       "data": {
-        "November": 7880,
-        "December": 7880,
-        "January 2027": 7880,
-        "February 2027": 7880,
-        "March 2027": 7880,
-        "April 2027": 7880,
-        "May 2027": 7880,
-        "June 2027": 7880,
-        "July 2027": 7880,
-        "August 2027": 7880,
-        "September 2027": 7880,
-        "October 2027": 7880,
-        "November 2027": 7880,
-        "December 2027": 7880
-      }
+        "November": 7880
+      },
+      "_endAfter": 10
     },
     {
       "id": 421,
@@ -4538,5 +4526,258 @@
     "exec-take_December 2026_2nd": "439326.6"
   },
   "nextId": 456,
-  "ledger": {}
+  "ledger": {
+    "29": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 8,
+      "skip": [],
+      "item": "LazadaPayLater"
+    },
+    "30": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 9,
+      "skip": [],
+      "item": "LazadaFastCash"
+    },
+    "310": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 8,
+      "skip": [],
+      "item": "FidoPH"
+    },
+    "315": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 8,
+      "skip": [],
+      "item": "Angelica Franzes Pineda"
+    },
+    "325": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "MacroFactor - Macro Tracker"
+    },
+    "328": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "Google AI Pro (5TB)"
+    },
+    "335": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "BPI CC"
+    },
+    "347": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "WOW Present Plus"
+    },
+    "349": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 8,
+      "skip": [],
+      "item": "MayaCredit"
+    },
+    "350": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 8,
+      "skip": [],
+      "item": "LazadaPayLater"
+    },
+    "351": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 8,
+      "skip": [],
+      "item": "LazadaFastCash"
+    },
+    "352": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 11,
+      "skip": [],
+      "item": "SLoan"
+    },
+    "355": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 8,
+      "skip": [],
+      "item": "Angelica Frances Pineda"
+    },
+    "358": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 8,
+      "skip": [],
+      "item": "Fido PH"
+    },
+    "359": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 8,
+      "skip": [],
+      "item": "Angelica Frances Pineda"
+    },
+    "362": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 9,
+      "skip": [],
+      "item": "ShopeePayLater"
+    },
+    "363": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 9,
+      "skip": [],
+      "item": "LazadaPayLater"
+    },
+    "364": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 9,
+      "skip": [],
+      "item": "LazadaFastCash"
+    },
+    "365": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 9,
+      "skip": [],
+      "item": "Angelica Frances Pineda"
+    },
+    "366": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 9,
+      "skip": [],
+      "item": "Erica Anne Baldo"
+    },
+    "367": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "Atome"
+    },
+    "369": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "X"
+    },
+    "371": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 9,
+      "skip": [],
+      "item": "FidoPH"
+    },
+    "377": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "Angelica Frances Pineda"
+    },
+    "378": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "Erica Anne Baldo"
+    },
+    "413": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 11,
+      "skip": [],
+      "item": "Maya Credit"
+    },
+    "415": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 11,
+      "skip": [],
+      "item": "Lazada Fast Cash"
+    },
+    "416": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 11,
+      "skip": [],
+      "item": "Atome"
+    },
+    "420": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "Zara"
+    },
+    "429": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 11,
+      "skip": [],
+      "item": "Laptop Monthly Payment"
+    },
+    "433": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "GCredit"
+    },
+    "434": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 10,
+      "skip": [],
+      "item": "Atome"
+    },
+    "451": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 11,
+      "skip": [],
+      "item": "ShopeePayLater"
+    },
+    "452": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 11,
+      "skip": [],
+      "item": "FidoPH"
+    },
+    "453": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 11,
+      "skip": [],
+      "item": "Angelica Frances Pineda"
+    },
+    "454": {
+      "ts": 1797320276455,
+      "all": false,
+      "end": 11,
+      "skip": [],
+      "item": "Francis Louie Ramos (Stock X)"
+    }
+  }
 }
