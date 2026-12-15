@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-15T07:38:29.089Z",
+  "exportedAt": "2026-12-15T07:41:58.415Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -1543,22 +1543,6 @@
       "_endAfter": 10
     },
     {
-      "id": 336,
-      "cat": "DEBT",
-      "subtype": "Personal",
-      "item": "Raynold Louie Salazar",
-      "channel": "BPI",
-      "date": "29",
-      "ada": "No",
-      "cutoff": "2nd",
-      "status": "On Time",
-      "installments": 1,
-      "paid_inst": 0,
-      "balance": 3440,
-      "minPayment": 0,
-      "data": {}
-    },
-    {
       "id": 337,
       "cat": "DEBT",
       "subtype": "Personal",
@@ -2143,22 +2127,6 @@
       }
     },
     {
-      "id": 361,
-      "cat": "DEBT",
-      "subtype": "Credit Card",
-      "item": "ShopeePayLater",
-      "channel": "GCash",
-      "date": "15",
-      "ada": "No",
-      "cutoff": "1st",
-      "status": "On Time",
-      "installments": 0,
-      "paid_inst": 0,
-      "balance": 434.89,
-      "minPayment": 434.89,
-      "data": {}
-    },
-    {
       "id": 362,
       "cat": "DEBT",
       "subtype": "Digital Bank",
@@ -2559,22 +2527,6 @@
       }
     },
     {
-      "id": 376,
-      "cat": "DEBT",
-      "subtype": "Personal",
-      "item": "Erica Anne Baldo",
-      "channel": "BPI",
-      "date": "15",
-      "ada": "No",
-      "cutoff": "1st",
-      "status": "On Time",
-      "installments": 0,
-      "paid_inst": 0,
-      "balance": 10000,
-      "minPayment": 0,
-      "data": {}
-    },
-    {
       "id": 377,
       "cat": "DEBT",
       "subtype": "Personal",
@@ -2662,22 +2614,6 @@
       "data": {
         "October": 7286
       }
-    },
-    {
-      "id": 383,
-      "cat": "DEBT",
-      "subtype": "Personal",
-      "item": "Cha Mendoza Batongbakal",
-      "channel": "BPI",
-      "date": "15",
-      "ada": "No",
-      "cutoff": "1st",
-      "status": "On Time",
-      "installments": 0,
-      "paid_inst": 0,
-      "balance": 10000,
-      "minPayment": 0,
-      "data": {}
     },
     {
       "id": 384,
@@ -2872,22 +2808,6 @@
       }
     },
     {
-      "id": 401,
-      "cat": "DEBT",
-      "subtype": "Personal",
-      "item": "Francis Nicko Louie Ramos",
-      "channel": "BPI",
-      "date": "29",
-      "ada": "No",
-      "cutoff": "2nd",
-      "status": "On Time",
-      "installments": 1,
-      "paid_inst": 1,
-      "balance": 40000,
-      "minPayment": 40000,
-      "data": {}
-    },
-    {
       "id": 402,
       "cat": "DEBT",
       "subtype": "Digital Bank",
@@ -3046,22 +2966,6 @@
         "November 2027": 6395.5,
         "December 2027": 6395.5
       }
-    },
-    {
-      "id": 412,
-      "cat": "DEBT",
-      "subtype": "Digital Bank",
-      "item": "Maya Credit",
-      "channel": "Paymaya",
-      "date": "12",
-      "ada": "No",
-      "cutoff": "1st",
-      "status": "On Time",
-      "installments": 1,
-      "paid_inst": 1,
-      "balance": 10755.16,
-      "minPayment": 0,
-      "data": {}
     },
     {
       "id": 413,
@@ -4484,36 +4388,61 @@
     "December 2026_422_ut": true
   },
   "comments": {
-    "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
-    "cmt_448_ls_cmt_November": "\"Perfume\"",
-    "cmt_433_ls_cmt_November": "\"Pink Tulip Flowers\"",
     "cmt_8_1st_June": "\"June 12 pick up\"",
     "cmt_330_1st_July": "\"July 13 - 17\"",
     "cmt_443_ls_cmt_November": "\"Nike Air Force 1 Mid Supreme White\"",
     "cmt_431_ls_cmt_November": "\"Cole Hann Shoes\"",
-    "cmt_430_ls_cmt_November": "\"Spicebomb Perfume\"",
     "cmt_450_ls_cmt_November": "\"18in1 Pressure Cooker\"",
     "cmt_9_2nd_June": "\"June 29 Delivered\"",
     "cmt_445_ls_cmt_November": "\"Cole Hann Shoes\"",
     "cmt_8_1st_September": "\"Dry Cleaning + 440\"",
-    "cmt_449_ls_cmt_November": "\"Pink Tulip Flowers Boquet\"",
     "cmt_434_ls_cmt_November": "\"Pefrume\"",
     "cmt_432_ls_cmt_November": "\"Perfume\"",
     "cmt_446_ls_cmt_November": "\"Perfume\"",
+    "cmt_444_ls_cmt_November": "\"Sunnies Flask\"",
+    "cmt_4_1st_July": "\"July 6 - 10\"",
+    "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
+    "cmt_448_ls_cmt_November": "\"Perfume\"",
+    "cmt_433_ls_cmt_November": "\"Pink Tulip Flowers\"",
+    "cmt_430_ls_cmt_November": "\"Spicebomb Perfume\"",
+    "cmt_449_ls_cmt_November": "\"Pink Tulip Flowers Boquet\"",
     "cmt_438_ls_cmt_November": "\"Sun 28 Feb 2027 7:30PM\"",
     "cmt_435_ls_cmt_November": "\"Sunnies Flask\"",
-    "cmt_401_d_debt2_October": "\"Laptop\"",
-    "cmt_444_ls_cmt_November": "\"Sunnies Flask\"",
     "cmt_447_ls_cmt_November": "\"Perfume\"",
-    "cmt_4_1st_July": "\"July 6 - 10\"",
     "cmt_436_ls_cmt_November": "\"Nike Air Force 1 Mid Supreme\""
   },
   "datepaid": {
-    "datepaid_428_November": "\"2026-11-15\""
+    "datepaid_443_November": "\"2026-11-29\"",
+    "datepaid_372_September": "\"2026-09-15\"",
+    "datepaid_445_November": "\"2026-11-29\"",
+    "datepaid_368_September": "\"2026-09-14\"",
+    "datepaid_419_November": "\"2026-11-12\"",
+    "datepaid_435_November": "\"2026-11-29\"",
+    "datepaid_428_November": "\"2026-11-15\"",
+    "datepaid_448_November": "\"2026-11-29\"",
+    "datepaid_374_September": "\"2026-09-29\"",
+    "datepaid_444_November": "\"2026-11-29\"",
+    "datepaid_373_September": "\"2026-09-15\"",
+    "datepaid_392_October": "\"2026-10-15\"",
+    "datepaid_449_November": "\"2026-11-29\"",
+    "datepaid_379_October": "\"2026-10-14\"",
+    "datepaid_433_November": "\"2026-11-29\"",
+    "datepaid_436_November": "\"2026-11-29\"",
+    "datepaid_447_November": "\"2026-11-29\"",
+    "datepaid_418_November": "\"2026-11-12\"",
+    "datepaid_434_November": "\"2026-11-29\"",
+    "datepaid_430_November": "\"2026-11-29\"",
+    "datepaid_446_November": "\"2026-11-29\"",
+    "datepaid_408_October": "\"2026-10-28\"",
+    "datepaid_431_November": "\"2026-11-29\"",
+    "datepaid_432_November": "\"2026-11-29\"",
+    "datepaid_450_November": "\"2026-11-29\"",
+    "datepaid_375_September": "\"2026-09-29\"",
+    "datepaid_398_October": "\"2026-10-17\""
   },
   "settings": {
-    "exec-take_December 2026_1st": "214538.65",
-    "exec-take_December 2026_2nd": "439326.6"
+    "exec-take_December 2026_2nd": "439326.6",
+    "exec-take_December 2026_1st": "214538.65"
   },
   "nextId": 456,
   "ledger": {
@@ -4565,6 +4494,13 @@
       "end": 10,
       "skip": [],
       "item": "BPI CC"
+    },
+    "336": {
+      "ts": 1797320515906,
+      "all": true,
+      "end": null,
+      "skip": [],
+      "item": "Raynold Louie Salazar"
     },
     "347": {
       "ts": 1797320276455,
@@ -4622,6 +4558,13 @@
       "skip": [],
       "item": "Angelica Frances Pineda"
     },
+    "361": {
+      "ts": 1797320515906,
+      "all": true,
+      "end": null,
+      "skip": [],
+      "item": "ShopeePayLater"
+    },
     "362": {
       "ts": 1797320276455,
       "all": false,
@@ -4678,6 +4621,13 @@
       "skip": [],
       "item": "FidoPH"
     },
+    "376": {
+      "ts": 1797320515906,
+      "all": true,
+      "end": null,
+      "skip": [],
+      "item": "Erica Anne Baldo"
+    },
     "377": {
       "ts": 1797320276455,
       "all": false,
@@ -4691,6 +4641,27 @@
       "end": 10,
       "skip": [],
       "item": "Erica Anne Baldo"
+    },
+    "383": {
+      "ts": 1797320515906,
+      "all": true,
+      "end": null,
+      "skip": [],
+      "item": "Cha Mendoza Batongbakal"
+    },
+    "401": {
+      "ts": 1797320515906,
+      "all": true,
+      "end": null,
+      "skip": [],
+      "item": "Francis Nicko Louie Ramos"
+    },
+    "412": {
+      "ts": 1797320515906,
+      "all": true,
+      "end": null,
+      "skip": [],
+      "item": "Maya Credit"
     },
     "413": {
       "ts": 1797320276455,
