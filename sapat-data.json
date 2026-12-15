@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-15T07:38:04.934Z",
+  "exportedAt": "2026-12-15T07:38:20.768Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -3268,7 +3268,7 @@
       "ada": "No",
       "cutoff": "2nd",
       "data": {
-        "December": 120000,
+        "December": 60000,
         "January 2027": 60000,
         "February 2027": 60000,
         "March 2027": 60000,
@@ -4479,7 +4479,9 @@
     "April 2026_9_2nd": true,
     "April 2026_10_2nd": true,
     "April 2026_330_1st": true,
-    "May 2026_330_1st": true
+    "May 2026_330_1st": true,
+    "December 2026_61_ut": true,
+    "December 2026_422_ut": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
