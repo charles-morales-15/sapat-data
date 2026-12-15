@@ -1,8 +1,9 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-14T12:10:18.180Z",
+  "schema": 3,
+  "exportedAt": "2026-12-15T07:37:41.906Z",
   "exportedBy": "SAPAT",
-  "month": "November 2026",
+  "month": "December 2026",
   "data": [
     {
       "id": 1,
@@ -266,15 +267,16 @@
       "installments": 0,
       "paid_inst": 0,
       "balance": 11488.24,
-      "data": {},
+      "data": {
+        "June": 3754.67,
+        "July": 3775.1,
+        "September": 3995.15
+      },
       "cutoff": "2nd",
       "minPayment": 3995.15,
       "totalPayments": 0,
       "_deletedOnFullPay": {
-        "June": 3754.67,
-        "July": 3775.1,
         "August": 3995.15,
-        "September": 3995.15,
         "October": 3995.15,
         "November": 3995.15,
         "December": 3995.15,
@@ -290,7 +292,12 @@
         "October 2027": 3995.15,
         "November 2027": 3995.15,
         "December 2027": 3995.15
-      }
+      },
+      "_fullyPaid": {
+        "period": "September 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 8
     },
     {
       "id": 30,
@@ -304,16 +311,17 @@
       "installments": 0,
       "paid_inst": 0,
       "balance": 8500,
-      "data": {},
-      "cutoff": "2nd",
-      "minPayment": 1926.17,
-      "totalPayments": 0,
-      "_deletedOnFullPay": {
+      "data": {
         "June": 1926.67,
         "July": 1926.17,
         "August": 1926.17,
         "September": 1926.17,
-        "October": 1926.17,
+        "October": 1926.17
+      },
+      "cutoff": "2nd",
+      "minPayment": 1926.17,
+      "totalPayments": 0,
+      "_deletedOnFullPay": {
         "November": 1926.17,
         "December": 1926.17,
         "January 2027": 1926.17,
@@ -328,7 +336,12 @@
         "October 2027": 1926.17,
         "November 2027": 1926.17,
         "December 2027": 1926.17
-      }
+      },
+      "_fullyPaid": {
+        "period": "October 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 9
     },
     {
       "id": 40,
@@ -978,12 +991,13 @@
       "balance": 3500,
       "minPayment": 3500,
       "totalPayments": 0,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "June": 3500,
+        "September": 3500
+      },
+      "_deletedOnFullPay": {
         "July": 3500,
         "August": 3500,
-        "September": 3500,
         "October": 3500,
         "November": 3500,
         "December": 3500,
@@ -999,7 +1013,12 @@
         "October 2027": 3500,
         "November 2027": 3500,
         "December 2027": 3500
-      }
+      },
+      "_fullyPaid": {
+        "period": "September 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 8
     },
     {
       "id": 101,
@@ -1097,12 +1116,13 @@
       "paid_inst": 0,
       "balance": 4410,
       "minPayment": 4410,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "June": 4410,
+        "September": 4410
+      },
+      "_deletedOnFullPay": {
         "July": 4410,
         "August": 4410,
-        "September": 4410,
         "October": 4410,
         "November": 4410,
         "December": 4410,
@@ -1118,7 +1138,12 @@
         "October 2027": 4410,
         "November 2027": 4410,
         "December 2027": 4410
-      }
+      },
+      "_fullyPaid": {
+        "period": "September 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 8
     },
     {
       "id": 317,
@@ -1300,7 +1325,8 @@
         "March": 589,
         "April": 589,
         "May": 589
-      }
+      },
+      "_endAfter": 10
     },
     {
       "id": 326,
@@ -1381,7 +1407,8 @@
         "January": 1100,
         "February": 1100,
         "November": 1100
-      }
+      },
+      "_endAfter": 10
     },
     {
       "id": 316,
@@ -1486,14 +1513,15 @@
       "paid_inst": 36,
       "balance": 26994.48,
       "minPayment": 5000,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "June": 5966.29,
         "July": 5966.29,
         "August": 5966.29,
         "September": 5966.29,
         "October": 5966.29,
-        "November": 5966.29,
+        "November": 5966.29
+      },
+      "_deletedOnFullPay": {
         "December": 5966.29,
         "January 2027": 3129.32,
         "February 2027": 3129.32,
@@ -1507,7 +1535,12 @@
         "October 2027": 3129.32,
         "November 2027": 3129.32,
         "December 2027": 3129.32
-      }
+      },
+      "_fullyPaid": {
+        "period": "November 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 10
     },
     {
       "id": 336,
@@ -1727,7 +1760,8 @@
         "June": 299,
         "July": 299,
         "August": 299
-      }
+      },
+      "_endAfter": 10
     },
     {
       "id": 349,
@@ -1743,10 +1777,11 @@
       "paid_inst": 0,
       "balance": 10755.16,
       "minPayment": 10755.16,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "August": 10755.16,
-        "September": 10755.16,
+        "September": 10755.16
+      },
+      "_deletedOnFullPay": {
         "October": 10755.16,
         "November": 10755.16,
         "December": 10755.16,
@@ -1762,7 +1797,12 @@
         "October 2027": 10755.16,
         "November 2027": 10755.16,
         "December 2027": 10755.16
-      }
+      },
+      "_fullyPaid": {
+        "period": "September 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 8
     },
     {
       "id": 350,
@@ -1778,10 +1818,11 @@
       "paid_inst": 0,
       "balance": 5798.96,
       "minPayment": 4438.72,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "August": 5798.96,
-        "September": 4438.72,
+        "September": 4438.72
+      },
+      "_deletedOnFullPay": {
         "October": 4438.72,
         "November": 4438.72,
         "December": 4438.72,
@@ -1797,7 +1838,12 @@
         "October 2027": 4438.72,
         "November 2027": 4438.72,
         "December 2027": 4438.72
-      }
+      },
+      "_fullyPaid": {
+        "period": "September 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 8
     },
     {
       "id": 351,
@@ -1813,10 +1859,11 @@
       "paid_inst": 0,
       "balance": 3224.67,
       "minPayment": 3224.67,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "August": 3224.67,
-        "September": 3224.67,
+        "September": 3224.67
+      },
+      "_deletedOnFullPay": {
         "October": 3224.67,
         "November": 3224.67,
         "December": 3224.67,
@@ -1832,7 +1879,12 @@
         "October 2027": 3224.67,
         "November 2027": 3224.67,
         "December 2027": 3224.67
-      }
+      },
+      "_fullyPaid": {
+        "period": "September 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 8
     },
     {
       "id": 352,
@@ -1848,18 +1900,24 @@
       "paid_inst": 9,
       "balance": 7465.29,
       "minPayment": 7465.29,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "August": 945.68,
         "September": 945.68,
         "October": 945.68,
-        "December": 945.68,
+        "December": 945.68
+      },
+      "_deletedOnFullPay": {
         "January 2027": 2836.95,
         "February 2027": 2836.95,
         "March 2027": 2836.95,
         "April 2027": 2836.95,
         "May 2027": 2836.95
-      }
+      },
+      "_fullyPaid": {
+        "period": "December 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 11
     },
     {
       "id": 354,
@@ -1914,10 +1972,11 @@
       "paid_inst": 0,
       "balance": 7500,
       "minPayment": 7500,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "August": 7500,
-        "September": 7500,
+        "September": 7500
+      },
+      "_deletedOnFullPay": {
         "October": 7500,
         "November": 7500,
         "December": 7500,
@@ -1933,7 +1992,12 @@
         "October 2027": 7500,
         "November 2027": 7500,
         "December 2027": 7500
-      }
+      },
+      "_fullyPaid": {
+        "period": "September 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 8
     },
     {
       "id": 356,
@@ -1999,10 +2063,11 @@
       "paid_inst": 0,
       "balance": 3591,
       "minPayment": 3591,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "August": 3591,
-        "September": 3591,
+        "September": 3591
+      },
+      "_deletedOnFullPay": {
         "October": 3591,
         "November": 3591,
         "December": 3591,
@@ -2018,7 +2083,12 @@
         "October 2027": 3591,
         "November 2027": 3591,
         "December 2027": 3591
-      }
+      },
+      "_fullyPaid": {
+        "period": "September 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 8
     },
     {
       "id": 359,
@@ -2034,10 +2104,11 @@
       "paid_inst": 0,
       "balance": 3000,
       "minPayment": 3000,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "August": 3000,
-        "September": 3000,
+        "September": 3000
+      },
+      "_deletedOnFullPay": {
         "October": 3000,
         "November": 3000,
         "December": 3000,
@@ -2053,7 +2124,12 @@
         "October 2027": 3000,
         "November 2027": 3000,
         "December 2027": 3000
-      }
+      },
+      "_fullyPaid": {
+        "period": "September 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 8
     },
     {
       "id": 360,
@@ -2096,10 +2172,11 @@
       "paid_inst": 0,
       "balance": 426.36,
       "minPayment": 426.36,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "September": 426.36,
-        "October": 426.36,
+        "October": 426.36
+      },
+      "_deletedOnFullPay": {
         "November": 426.36,
         "December": 426.36,
         "January 2027": 426.36,
@@ -2114,7 +2191,12 @@
         "October 2027": 426.36,
         "November 2027": 426.36,
         "December 2027": 426.36
-      }
+      },
+      "_fullyPaid": {
+        "period": "October 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 9
     },
     {
       "id": 363,
@@ -2130,10 +2212,11 @@
       "paid_inst": 0,
       "balance": 4114.35,
       "minPayment": 4114.35,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "September": 4114.35,
-        "October": 4114.35,
+        "October": 4114.35
+      },
+      "_deletedOnFullPay": {
         "November": 4114.35,
         "December": 4114.35,
         "January 2027": 4114.35,
@@ -2148,7 +2231,12 @@
         "October 2027": 4114.35,
         "November 2027": 4114.35,
         "December 2027": 4114.35
-      }
+      },
+      "_fullyPaid": {
+        "period": "October 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 9
     },
     {
       "id": 364,
@@ -2164,10 +2252,11 @@
       "paid_inst": 0,
       "balance": 4601.35,
       "minPayment": 4601.35,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "September": 4601.35,
-        "October": 4601.35,
+        "October": 4601.35
+      },
+      "_deletedOnFullPay": {
         "November": 4601.35,
         "December": 4601.35,
         "January 2027": 4601.35,
@@ -2182,7 +2271,12 @@
         "October 2027": 4601.35,
         "November 2027": 4601.35,
         "December 2027": 4601.35
-      }
+      },
+      "_fullyPaid": {
+        "period": "October 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 9
     },
     {
       "id": 365,
@@ -2198,10 +2292,11 @@
       "paid_inst": 0,
       "balance": 10000,
       "minPayment": 10000,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "September": 10000,
-        "October": 10000,
+        "October": 10000
+      },
+      "_deletedOnFullPay": {
         "November": 10000,
         "December": 10000,
         "January 2027": 10000,
@@ -2216,7 +2311,12 @@
         "October 2027": 10000,
         "November 2027": 10000,
         "December 2027": 10000
-      }
+      },
+      "_fullyPaid": {
+        "period": "October 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 9
     },
     {
       "id": 366,
@@ -2232,10 +2332,11 @@
       "paid_inst": 0,
       "balance": 3000,
       "minPayment": 3000,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "September": 3000,
-        "October": 3000,
+        "October": 3000
+      },
+      "_deletedOnFullPay": {
         "November": 3000,
         "December": 3000,
         "January 2027": 3000,
@@ -2250,7 +2351,12 @@
         "October 2027": 3000,
         "November 2027": 3000,
         "December 2027": 3000
-      }
+      },
+      "_fullyPaid": {
+        "period": "October 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 9
     },
     {
       "id": 367,
@@ -2266,10 +2372,11 @@
       "paid_inst": 0,
       "balance": 6387.93,
       "minPayment": 6387.93,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "October": 6387.93,
-        "November": 6387.93,
+        "November": 6387.93
+      },
+      "_deletedOnFullPay": {
         "December": 6387.93,
         "January 2027": 6387.93,
         "February 2027": 6387.93,
@@ -2283,7 +2390,12 @@
         "October 2027": 6387.93,
         "November 2027": 6387.93,
         "December 2027": 6387.93
-      }
+      },
+      "_fullyPaid": {
+        "period": "November 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 10
     },
     {
       "id": 368,
@@ -2320,7 +2432,8 @@
         "August": 350,
         "October": 350,
         "November": 350
-      }
+      },
+      "_endAfter": 10
     },
     {
       "id": 370,
@@ -2375,10 +2488,11 @@
       "paid_inst": 0,
       "balance": 1517,
       "minPayment": 1517,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "September": 1517,
-        "October": 1517,
+        "October": 1517
+      },
+      "_deletedOnFullPay": {
         "November": 1517,
         "December": 1517,
         "January 2027": 1517,
@@ -2393,7 +2507,12 @@
         "October 2027": 1517,
         "November 2027": 1517,
         "December 2027": 1517
-      }
+      },
+      "_fullyPaid": {
+        "period": "October 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 9
     },
     {
       "id": 372,
@@ -2469,10 +2588,11 @@
       "paid_inst": 0,
       "balance": 15000,
       "minPayment": 15000,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "October": 5000,
-        "November": 15000,
+        "November": 15000
+      },
+      "_deletedOnFullPay": {
         "December": 15000,
         "January 2027": 15000,
         "February 2027": 15000,
@@ -2486,7 +2606,12 @@
         "October 2027": 15000,
         "November 2027": 15000,
         "December 2027": 15000
-      }
+      },
+      "_fullyPaid": {
+        "period": "November 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 10
     },
     {
       "id": 378,
@@ -2502,10 +2627,11 @@
       "paid_inst": 0,
       "balance": 10000,
       "minPayment": 10000,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "October": 10000,
-        "November": 10000,
+        "November": 10000
+      },
+      "_deletedOnFullPay": {
         "December": 10000,
         "January 2027": 10000,
         "February 2027": 10000,
@@ -2519,7 +2645,12 @@
         "October 2027": 10000,
         "November 2027": 10000,
         "December 2027": 10000
-      }
+      },
+      "_fullyPaid": {
+        "period": "November 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 10
     },
     {
       "id": 379,
@@ -2946,10 +3077,11 @@
       "paid_inst": 24,
       "balance": 16132.74,
       "minPayment": 16132.74,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "November": 10755.16,
-        "December": 10755.16,
+        "December": 10755.16
+      },
+      "_deletedOnFullPay": {
         "January 2027": 10755.16,
         "February 2027": 10755.16,
         "March 2027": 10755.16,
@@ -2962,7 +3094,12 @@
         "October 2027": 10755.16,
         "November 2027": 10755.16,
         "December 2027": 10755.16
-      }
+      },
+      "_fullyPaid": {
+        "period": "December 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 11
     },
     {
       "id": 414,
@@ -3010,10 +3147,11 @@
       "paid_inst": 0,
       "balance": 3490.68,
       "minPayment": 3490.68,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "November": 2720.01,
-        "December": 2720.01,
+        "December": 2720.01
+      },
+      "_deletedOnFullPay": {
         "January 2027": 2720.01,
         "February 2027": 2720.01,
         "March 2027": 2720.01,
@@ -3026,7 +3164,12 @@
         "October 2027": 2720.01,
         "November 2027": 2720.01,
         "December 2027": 2720.01
-      }
+      },
+      "_fullyPaid": {
+        "period": "December 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 11
     },
     {
       "id": 416,
@@ -3042,9 +3185,10 @@
       "paid_inst": 0,
       "balance": 10353.86,
       "minPayment": 8623.93,
-      "data": {},
+      "data": {
+        "December": 8623.93
+      },
       "_deletedOnFullPay": {
-        "December": 8623.93,
         "January 2027": 8623.93,
         "February 2027": 8623.93,
         "March 2027": 8623.93,
@@ -3057,7 +3201,12 @@
         "October 2027": 8623.93,
         "November 2027": 8623.93,
         "December 2027": 8623.93
-      }
+      },
+      "_fullyPaid": {
+        "period": "December 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 11
     },
     {
       "id": 418,
@@ -3091,7 +3240,20 @@
       "subtype": "Clothing",
       "date": "12",
       "data": {
-        "November": 7880
+        "November": 7880,
+        "December": 7880,
+        "January 2027": 7880,
+        "February 2027": 7880,
+        "March 2027": 7880,
+        "April 2027": 7880,
+        "May 2027": 7880,
+        "June 2027": 7880,
+        "July 2027": 7880,
+        "August 2027": 7880,
+        "September 2027": 7880,
+        "October 2027": 7880,
+        "November 2027": 7880,
+        "December 2027": 7880
       }
     },
     {
@@ -3104,7 +3266,20 @@
       "subtype": "Food & Grocery",
       "date": "12",
       "data": {
-        "November": 9659.88
+        "November": 9659.88,
+        "December": 9659.88,
+        "January 2027": 9659.88,
+        "February 2027": 9659.88,
+        "March 2027": 9659.88,
+        "April 2027": 9659.88,
+        "May 2027": 9659.88,
+        "June 2027": 9659.88,
+        "July 2027": 9659.88,
+        "August 2027": 9659.88,
+        "September 2027": 9659.88,
+        "October 2027": 9659.88,
+        "November 2027": 9659.88,
+        "December 2027": 9659.88
       }
     },
     {
@@ -3272,9 +3447,10 @@
       "paid_inst": 24,
       "balance": 1917.65,
       "minPayment": 1917.65,
-      "data": {},
+      "data": {
+        "December": 1916.25
+      },
       "_deletedOnFullPay": {
-        "December": 1916.25,
         "January 2027": 1916.25,
         "February 2027": 1916.25,
         "March 2027": 1916.25,
@@ -3287,7 +3463,12 @@
         "October 2027": 1916.25,
         "November 2027": 1916.25,
         "December 2027": 1916.25
-      }
+      },
+      "_fullyPaid": {
+        "period": "December 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 11
     },
     {
       "id": 430,
@@ -3386,10 +3567,15 @@
       "paid_inst": 1,
       "balance": 4949.7,
       "minPayment": 4949.7,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "November": 4949.7
-      }
+      },
+      "_deletedOnFullPay": {},
+      "_fullyPaid": {
+        "period": "November 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 10
     },
     {
       "id": 434,
@@ -3405,10 +3591,15 @@
       "paid_inst": 1,
       "balance": 8419.73,
       "minPayment": 8419.73,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "November": 8419.73
-      }
+      },
+      "_deletedOnFullPay": {},
+      "_fullyPaid": {
+        "period": "November 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 10
     },
     {
       "id": 435,
@@ -3669,10 +3860,15 @@
       "paid_inst": 1,
       "balance": 2500,
       "minPayment": 2500,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "December": 2500
-      }
+      },
+      "_deletedOnFullPay": {},
+      "_fullyPaid": {
+        "period": "December 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 11
     },
     {
       "id": 452,
@@ -3688,10 +3884,15 @@
       "paid_inst": 1,
       "balance": 12069,
       "minPayment": 12069,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "December": 12069
-      }
+      },
+      "_deletedOnFullPay": {},
+      "_fullyPaid": {
+        "period": "December 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 11
     },
     {
       "id": 453,
@@ -3707,10 +3908,15 @@
       "paid_inst": 1,
       "balance": 15000,
       "minPayment": 15000,
-      "data": {},
-      "_deletedOnFullPay": {
+      "data": {
         "December": 15000
-      }
+      },
+      "_deletedOnFullPay": {},
+      "_fullyPaid": {
+        "period": "December 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 11
     },
     {
       "id": 454,
@@ -3726,49 +3932,15 @@
       "paid_inst": 1,
       "balance": 12059.09,
       "minPayment": 12059.09,
-      "data": {},
-      "_deletedOnFullPay": {
-        "December": 12059.09
-      }
-    },
-    {
-      "id": 318,
-      "cat": "SUBSCRIPTIONS",
-      "item": "Apple Fitness+",
-      "channel": "BPI",
-      "date": "28",
-      "ada": "Yes",
-      "action": "Keep",
-      "subtype": "Health & Fitness",
-      "paymentTerms": "Annual",
-      "cutoff": "2nd",
       "data": {
-        "June": 149,
-        "January": 149,
-        "February": 149,
-        "March": 149,
-        "April": 149,
-        "May": 149,
-        "July": 149,
-        "August": 149,
-        "September": 149,
-        "October": 149,
-        "November": 1190,
-        "December": 149,
-        "January 2027": 149,
-        "February 2027": 149,
-        "March 2027": 149,
-        "April 2027": 149,
-        "May 2027": 149,
-        "June 2027": 149,
-        "July 2027": 149,
-        "August 2027": 149,
-        "September 2027": 149,
-        "October 2027": 149,
-        "November 2027": 149,
-        "December 2027": 149
+        "December": 12059.09
       },
-      "amount": 149
+      "_deletedOnFullPay": {},
+      "_fullyPaid": {
+        "period": "December 2026",
+        "prevEnd": null
+      },
+      "_endAfter": 11
     },
     {
       "id": 455,
@@ -4110,350 +4282,7 @@
     "November 2026_424_subs": true,
     "November 2026_425_subs": true,
     "November 2026_426_subs": true,
-    "January 2026_1_debt1": true,
-    "January 2026_2_debt2": true,
-    "January 2026_3_debt2": true,
-    "January 2026_4_debt1": true,
-    "January 2026_8_debt1": true,
-    "January 2026_9_debt2": true,
-    "January 2026_10_debt2": true,
-    "January 2026_40_debt2": true,
-    "January 2026_41_debt2": true,
-    "January 2026_42_debt1": true,
-    "January 2026_61_debt2": true,
-    "January 2026_62_debt1": true,
-    "January 2026_63_debt1": true,
-    "January 2026_64_debt1": true,
-    "January 2026_65_debt2": true,
-    "January 2026_66_debt1": true,
-    "January 2026_70_debt1": true,
-    "January 2026_74_debt2": true,
-    "January 2026_75_debt2": true,
-    "January 2026_76_debt2": true,
-    "January 2026_90_debt2": true,
-    "January 2026_91_debt2": true,
-    "January 2026_92_debt2": true,
-    "January 2026_93_debt2": true,
-    "January 2026_318_debt2": true,
-    "January 2026_324_debt2": true,
-    "January 2026_325_debt2": true,
-    "January 2026_326_debt1": true,
-    "January 2026_328_debt2": true,
-    "January 2026_330_debt1": true,
-    "January 2026_347_debt2": true,
-    "January 2026_354_debt1": true,
-    "January 2026_357_debt2": true,
-    "January 2026_369_debt2": true,
-    "January 2026_370_debt2": true,
-    "February 2026_1_debt1": true,
-    "February 2026_2_debt2": true,
-    "February 2026_3_debt2": true,
-    "February 2026_4_debt1": true,
-    "February 2026_8_debt1": true,
-    "February 2026_9_debt2": true,
-    "February 2026_10_debt2": true,
-    "February 2026_40_debt2": true,
-    "February 2026_41_debt2": true,
-    "February 2026_42_debt1": true,
-    "February 2026_61_debt2": true,
-    "February 2026_62_debt1": true,
-    "February 2026_63_debt1": true,
-    "February 2026_64_debt1": true,
-    "February 2026_65_debt2": true,
-    "February 2026_66_debt1": true,
-    "February 2026_70_debt1": true,
-    "February 2026_74_debt2": true,
-    "February 2026_75_debt2": true,
-    "February 2026_76_debt2": true,
-    "February 2026_90_debt2": true,
-    "February 2026_92_debt2": true,
-    "February 2026_318_debt2": true,
-    "February 2026_324_debt2": true,
-    "February 2026_325_debt2": true,
-    "February 2026_326_debt1": true,
-    "February 2026_328_debt2": true,
-    "February 2026_330_debt1": true,
-    "February 2026_347_debt2": true,
-    "February 2026_354_debt1": true,
-    "February 2026_357_debt2": true,
-    "February 2026_369_debt2": true,
-    "February 2026_370_debt2": true,
-    "March 2026_1_debt1": true,
-    "March 2026_2_debt2": true,
-    "March 2026_3_debt2": true,
-    "March 2026_4_debt1": true,
-    "March 2026_8_debt1": true,
-    "March 2026_9_debt2": true,
-    "March 2026_10_debt2": true,
-    "March 2026_40_debt2": true,
-    "March 2026_41_debt2": true,
-    "March 2026_42_debt1": true,
-    "March 2026_61_debt2": true,
-    "March 2026_62_debt1": true,
-    "March 2026_63_debt1": true,
-    "March 2026_64_debt1": true,
-    "March 2026_65_debt2": true,
-    "March 2026_66_debt1": true,
-    "March 2026_70_debt1": true,
-    "March 2026_74_debt2": true,
-    "March 2026_75_debt2": true,
-    "March 2026_76_debt2": true,
-    "March 2026_91_debt2": true,
-    "March 2026_93_debt2": true,
-    "March 2026_318_debt2": true,
-    "March 2026_324_debt2": true,
-    "March 2026_325_debt2": true,
-    "March 2026_326_debt1": true,
-    "March 2026_327_debt1": true,
-    "March 2026_328_debt2": true,
-    "March 2026_330_debt1": true,
-    "March 2026_347_debt2": true,
-    "March 2026_354_debt1": true,
-    "March 2026_357_debt2": true,
-    "March 2026_369_debt2": true,
-    "March 2026_370_debt2": true,
-    "April 2026_1_debt1": true,
-    "April 2026_2_debt2": true,
-    "April 2026_3_debt2": true,
-    "April 2026_4_debt1": true,
-    "April 2026_8_debt1": true,
-    "April 2026_9_debt2": true,
-    "April 2026_10_debt2": true,
-    "April 2026_40_debt2": true,
-    "April 2026_41_debt2": true,
-    "April 2026_42_debt1": true,
-    "April 2026_61_debt2": true,
-    "April 2026_62_debt1": true,
-    "April 2026_63_debt1": true,
-    "April 2026_64_debt1": true,
-    "April 2026_65_debt2": true,
-    "April 2026_66_debt1": true,
-    "April 2026_70_debt1": true,
-    "April 2026_74_debt2": true,
-    "April 2026_75_debt2": true,
-    "April 2026_76_debt2": true,
-    "April 2026_85_debt1": true,
-    "April 2026_86_debt1": true,
-    "April 2026_90_debt2": true,
-    "April 2026_93_debt2": true,
-    "April 2026_318_debt2": true,
-    "April 2026_324_debt2": true,
-    "April 2026_325_debt2": true,
-    "April 2026_326_debt1": true,
-    "April 2026_328_debt2": true,
-    "April 2026_330_debt1": true,
-    "April 2026_347_debt2": true,
-    "April 2026_354_debt1": true,
-    "April 2026_357_debt2": true,
-    "April 2026_369_debt2": true,
-    "April 2026_370_debt2": true,
-    "May 2026_1_debt1": true,
-    "May 2026_2_debt2": true,
-    "May 2026_3_debt2": true,
-    "May 2026_4_debt1": true,
-    "May 2026_8_debt1": true,
-    "May 2026_9_debt2": true,
-    "May 2026_10_debt2": true,
-    "May 2026_40_debt2": true,
-    "May 2026_41_debt2": true,
-    "May 2026_42_debt1": true,
-    "May 2026_61_debt2": true,
-    "May 2026_62_debt1": true,
-    "May 2026_63_debt1": true,
-    "May 2026_64_debt1": true,
-    "May 2026_65_debt2": true,
-    "May 2026_66_debt1": true,
-    "May 2026_70_debt1": true,
-    "May 2026_74_debt2": true,
-    "May 2026_75_debt2": true,
-    "May 2026_76_debt2": true,
-    "May 2026_90_debt2": true,
-    "May 2026_91_debt2": true,
-    "May 2026_92_debt2": true,
-    "May 2026_318_debt2": true,
-    "May 2026_324_debt2": true,
-    "May 2026_325_debt2": true,
-    "May 2026_326_debt1": true,
-    "May 2026_328_debt2": true,
-    "May 2026_330_debt1": true,
-    "May 2026_347_debt2": true,
-    "May 2026_354_debt1": true,
-    "May 2026_357_debt2": true,
-    "May 2026_369_debt2": true,
-    "May 2026_370_debt2": true,
-    "June 2026_1_debt1": true,
-    "June 2026_2_debt2": true,
-    "June 2026_3_debt2": true,
-    "June 2026_4_debt1": true,
-    "June 2026_8_debt1": true,
-    "June 2026_9_debt2": true,
-    "June 2026_10_debt2": true,
-    "June 2026_40_debt2": true,
-    "June 2026_41_debt2": true,
-    "June 2026_42_debt1": true,
-    "June 2026_61_debt2": true,
-    "June 2026_62_debt1": true,
-    "June 2026_63_debt1": true,
-    "June 2026_64_debt1": true,
-    "June 2026_65_debt2": true,
-    "June 2026_66_debt1": true,
-    "June 2026_70_debt1": true,
-    "June 2026_74_debt2": true,
-    "June 2026_75_debt2": true,
-    "June 2026_76_debt2": true,
-    "June 2026_318_debt2": true,
-    "June 2026_324_debt2": true,
-    "June 2026_325_debt2": true,
-    "June 2026_326_debt1": true,
-    "June 2026_328_debt2": true,
-    "June 2026_330_debt1": true,
-    "June 2026_347_debt2": true,
-    "June 2026_354_debt1": true,
-    "June 2026_357_debt2": true,
-    "June 2026_369_debt2": true,
-    "June 2026_370_debt2": true,
-    "July 2026_1_debt1": true,
-    "July 2026_2_debt2": true,
-    "July 2026_3_debt2": true,
-    "July 2026_4_debt1": true,
-    "July 2026_8_debt1": true,
-    "July 2026_9_debt2": true,
-    "July 2026_10_debt2": true,
-    "July 2026_40_debt2": true,
-    "July 2026_41_debt2": true,
-    "July 2026_42_debt1": true,
-    "July 2026_61_debt2": true,
-    "July 2026_62_debt1": true,
-    "July 2026_63_debt1": true,
-    "July 2026_64_debt1": true,
-    "July 2026_65_debt2": true,
-    "July 2026_66_debt1": true,
-    "July 2026_70_debt1": true,
-    "July 2026_74_debt2": true,
-    "July 2026_75_debt2": true,
-    "July 2026_76_debt2": true,
-    "July 2026_318_debt2": true,
-    "July 2026_324_debt2": true,
-    "July 2026_325_debt2": true,
-    "July 2026_326_debt1": true,
-    "July 2026_328_debt2": true,
-    "July 2026_330_debt1": true,
-    "July 2026_347_debt2": true,
-    "July 2026_354_debt1": true,
-    "July 2026_357_debt2": true,
-    "July 2026_369_debt2": true,
-    "July 2026_370_debt2": true,
-    "August 2026_1_debt1": true,
-    "August 2026_2_debt2": true,
-    "August 2026_3_debt2": true,
-    "August 2026_4_debt1": true,
-    "August 2026_8_debt1": true,
-    "August 2026_9_debt2": true,
-    "August 2026_10_debt2": true,
-    "August 2026_40_debt2": true,
-    "August 2026_41_debt2": true,
-    "August 2026_42_debt1": true,
-    "August 2026_61_debt2": true,
-    "August 2026_62_debt1": true,
-    "August 2026_63_debt1": true,
-    "August 2026_64_debt1": true,
-    "August 2026_65_debt2": true,
-    "August 2026_66_debt1": true,
-    "August 2026_70_debt1": true,
-    "August 2026_74_debt2": true,
-    "August 2026_75_debt2": true,
-    "August 2026_76_debt2": true,
-    "August 2026_318_debt2": true,
-    "August 2026_324_debt2": true,
-    "August 2026_325_debt2": true,
-    "August 2026_326_debt1": true,
-    "August 2026_328_debt2": true,
-    "August 2026_330_debt1": true,
-    "August 2026_347_debt2": true,
-    "August 2026_354_debt1": true,
-    "August 2026_356_debt1": true,
-    "August 2026_357_debt2": true,
-    "August 2026_360_debt2": true,
-    "August 2026_369_debt2": true,
-    "August 2026_370_debt2": true,
-    "September 2026_1_debt1": true,
-    "September 2026_2_debt2": true,
-    "September 2026_3_debt2": true,
-    "September 2026_4_debt1": true,
-    "September 2026_8_debt1": true,
-    "September 2026_9_debt2": true,
-    "September 2026_10_debt2": true,
-    "September 2026_40_debt2": true,
-    "September 2026_41_debt2": true,
-    "September 2026_42_debt1": true,
-    "September 2026_61_debt2": true,
-    "September 2026_62_debt1": true,
-    "September 2026_63_debt1": true,
-    "September 2026_64_debt1": true,
-    "September 2026_65_debt2": true,
-    "September 2026_66_debt1": true,
-    "September 2026_70_debt1": true,
-    "September 2026_74_debt2": true,
-    "September 2026_75_debt2": true,
-    "September 2026_76_debt2": true,
-    "September 2026_318_debt2": true,
-    "September 2026_323_debt2": true,
-    "September 2026_324_debt2": true,
-    "September 2026_325_debt2": true,
-    "September 2026_326_debt1": true,
-    "September 2026_328_debt2": true,
-    "September 2026_330_debt1": true,
-    "September 2026_347_debt2": true,
-    "September 2026_354_debt1": true,
-    "September 2026_357_debt2": true,
-    "September 2026_368_debt1": true,
-    "September 2026_369_debt2": true,
-    "September 2026_370_debt2": true,
-    "September 2026_372_debt1": true,
-    "September 2026_373_debt1": true,
-    "September 2026_374_debt2": true,
-    "September 2026_375_debt2": true,
-    "October 2026_1_debt1": true,
-    "October 2026_2_debt2": true,
-    "October 2026_3_debt2": true,
-    "October 2026_4_debt1": true,
-    "October 2026_8_debt1": true,
-    "October 2026_9_debt2": true,
-    "October 2026_10_debt2": true,
-    "October 2026_40_debt2": true,
-    "October 2026_41_debt2": true,
-    "October 2026_42_debt1": true,
-    "October 2026_61_debt2": true,
-    "October 2026_62_debt1": true,
-    "October 2026_63_debt1": true,
-    "October 2026_64_debt1": true,
-    "October 2026_65_debt2": true,
-    "October 2026_66_debt1": true,
-    "October 2026_70_debt1": true,
-    "October 2026_74_debt2": true,
-    "October 2026_75_debt2": true,
-    "October 2026_76_debt2": true,
-    "October 2026_318_debt2": true,
-    "October 2026_320_debt2": true,
-    "October 2026_324_debt2": true,
-    "October 2026_325_debt2": true,
-    "October 2026_326_debt1": true,
-    "October 2026_328_debt2": true,
-    "October 2026_330_debt1": true,
-    "October 2026_347_debt2": true,
-    "October 2026_354_debt1": true,
-    "October 2026_357_debt2": true,
-    "October 2026_370_debt2": true,
-    "October 2026_379_debt1": true,
-    "October 2026_392_debt1": true,
-    "October 2026_394_debt1": true,
-    "October 2026_398_debt2": true,
-    "October 2026_400_debt2": true,
-    "October 2026_407_debt2": true,
-    "October 2026_408_debt2": true,
-    "October 2026_410_debt2": true,
     "November 2026_428_ls": true,
-    "October 2026_369_debt2": true,
     "November 2026_9_2nd": true,
     "November 2026_2_2nd": true,
     "November 2026_410_2nd": true,
@@ -4634,27 +4463,47 @@
     "December 2026_454_debt1": true,
     "December 2026_63_ut": true,
     "January 2027_62_ut": true,
-    "November 2026_1_debt1": true,
-    "November 2026_2_debt2": true,
-    "November 2026_3_debt2": true,
-    "November 2026_4_debt1": true,
-    "November 2026_8_debt1": true,
-    "November 2026_9_debt2": true,
-    "November 2026_10_debt2": true,
     "November 2026_76_subs": true,
     "November 2026_328_subs": true,
-    "November 2026_330_debt1": true,
     "November 2026_369_subs": true,
-    "November 2026_394_debt1": true,
     "November 2026_400_ins": true,
-    "November 2026_407_debt2": true,
-    "November 2026_410_debt2": true,
-    "November 2026_420_debt1": true,
-    "November 2026_421_debt1": true,
     "December 2026_394_1st": true,
     "December 2026_326_subs": true,
     "December 2026_70_subs": true,
-    "December 2026_455_ls": true
+    "December 2026_455_ls": true,
+    "January 2026_1_1st": true,
+    "January 2026_2_2nd": true,
+    "January 2026_3_2nd": true,
+    "January 2026_4_1st": true,
+    "January 2026_8_1st": true,
+    "January 2026_9_2nd": true,
+    "January 2026_10_2nd": true,
+    "January 2026_330_1st": true,
+    "February 2026_1_1st": true,
+    "February 2026_2_2nd": true,
+    "February 2026_3_2nd": true,
+    "February 2026_4_1st": true,
+    "February 2026_8_1st": true,
+    "February 2026_9_2nd": true,
+    "February 2026_10_2nd": true,
+    "February 2026_330_1st": true,
+    "March 2026_1_1st": true,
+    "March 2026_2_2nd": true,
+    "March 2026_3_2nd": true,
+    "March 2026_4_1st": true,
+    "March 2026_8_1st": true,
+    "March 2026_9_2nd": true,
+    "March 2026_10_2nd": true,
+    "March 2026_330_1st": true,
+    "April 2026_1_1st": true,
+    "April 2026_2_2nd": true,
+    "April 2026_3_2nd": true,
+    "April 2026_4_1st": true,
+    "April 2026_8_1st": true,
+    "April 2026_9_2nd": true,
+    "April 2026_10_2nd": true,
+    "April 2026_330_1st": true,
+    "May 2026_330_1st": true
   },
   "comments": {
     "cmt_437_ls_cmt_November": "\"with 1500 damage fee for toilet lid\"",
@@ -4674,13 +4523,20 @@
     "cmt_432_ls_cmt_November": "\"Perfume\"",
     "cmt_446_ls_cmt_November": "\"Perfume\"",
     "cmt_438_ls_cmt_November": "\"Sun 28 Feb 2027 7:30PM\"",
-    "cmt_313_d_debt2_September": "\"Closed\"",
     "cmt_435_ls_cmt_November": "\"Sunnies Flask\"",
     "cmt_401_d_debt2_October": "\"Laptop\"",
     "cmt_444_ls_cmt_November": "\"Sunnies Flask\"",
     "cmt_447_ls_cmt_November": "\"Perfume\"",
-    "cmt_390_2nd_October": "\"Oct 19 - 29\"",
     "cmt_4_1st_July": "\"July 6 - 10\"",
     "cmt_436_ls_cmt_November": "\"Nike Air Force 1 Mid Supreme\""
-  }
+  },
+  "datepaid": {
+    "datepaid_428_November": "\"2026-11-15\""
+  },
+  "settings": {
+    "exec-take_December 2026_1st": "214538.65",
+    "exec-take_December 2026_2nd": "439326.6"
+  },
+  "nextId": 456,
+  "ledger": {}
 }
