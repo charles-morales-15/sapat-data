@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-15T07:41:58.415Z",
+  "exportedAt": "2026-12-22T05:31:26.277Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -2011,7 +2011,7 @@
         "September": 1260,
         "October": 1260,
         "November": 1260,
-        "December": 1260,
+        "December": 1200,
         "January": 1260,
         "February": 1260,
         "March": 1260,
@@ -4413,6 +4413,7 @@
   },
   "datepaid": {
     "datepaid_443_November": "\"2026-11-29\"",
+    "datepaid_437_November": "\"2026-11-26\"",
     "datepaid_372_September": "\"2026-09-15\"",
     "datepaid_445_November": "\"2026-11-29\"",
     "datepaid_368_September": "\"2026-09-14\"",
@@ -4425,6 +4426,7 @@
     "datepaid_373_September": "\"2026-09-15\"",
     "datepaid_392_October": "\"2026-10-15\"",
     "datepaid_449_November": "\"2026-11-29\"",
+    "datepaid_455_December": "\"2026-12-14\"",
     "datepaid_379_October": "\"2026-10-14\"",
     "datepaid_433_November": "\"2026-11-29\"",
     "datepaid_436_November": "\"2026-11-29\"",
@@ -4433,6 +4435,7 @@
     "datepaid_434_November": "\"2026-11-29\"",
     "datepaid_430_November": "\"2026-11-29\"",
     "datepaid_446_November": "\"2026-11-29\"",
+    "datepaid_438_November": "\"2026-11-26\"",
     "datepaid_408_October": "\"2026-10-28\"",
     "datepaid_431_November": "\"2026-11-29\"",
     "datepaid_432_November": "\"2026-11-29\"",
