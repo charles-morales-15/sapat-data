@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-22T05:32:54.575Z",
+  "exportedAt": "2026-12-22T05:33:36.709Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -729,7 +729,7 @@
         "September": 300,
         "October": 300,
         "November": 300,
-        "December": 300,
+        "December": 1100,
         "January": 300,
         "February": 300,
         "March": 300,
@@ -4367,7 +4367,8 @@
     "December 2026_422_ut": true,
     "December 2026_357_subs": true,
     "December 2026_321_subs": true,
-    "December 2026_75_subs": true
+    "December 2026_75_subs": true,
+    "December 2026_74_subs": true
   },
   "comments": {
     "cmt_8_1st_June": "\"June 12 pick up\"",
