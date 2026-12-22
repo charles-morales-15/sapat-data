@@ -1,9 +1,9 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-22T05:44:25.030Z",
+  "exportedAt": "2026-12-22T06:31:45.369Z",
   "exportedBy": "SAPAT",
-  "month": "March 2027",
+  "month": "December 2026",
   "data": [
     {
       "id": 1,
@@ -4373,7 +4373,8 @@
     "December 2026_65_ut": true,
     "January 2027_65_ut": true,
     "February 2027_65_ut": true,
-    "March 2027_65_ut": true
+    "March 2027_65_ut": true,
+    "December 2026_10_2nd": true
   },
   "comments": {
     "cmt_8_1st_June": "\"June 12 pick up\"",
