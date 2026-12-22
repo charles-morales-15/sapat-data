@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-22T05:31:57.808Z",
+  "exportedAt": "2026-12-22T05:32:08.252Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -1226,7 +1226,8 @@
       "paymentTerms": "Annual",
       "cutoff": "2nd",
       "data": {
-        "December": 4990
+        "December": 4990,
+        "December 2027": 4990
       },
       "amount": 4990
     },
@@ -4375,7 +4376,8 @@
     "May 2026_330_1st": true,
     "December 2026_61_ut": true,
     "December 2026_422_ut": true,
-    "December 2026_357_subs": true
+    "December 2026_357_subs": true,
+    "December 2026_321_subs": true
   },
   "comments": {
     "cmt_8_1st_June": "\"June 12 pick up\"",
