@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-22T05:31:26.277Z",
+  "exportedAt": "2026-12-22T05:31:52.198Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -2003,15 +2003,15 @@
       "ada": "No",
       "action": "Review",
       "subtype": "Entertainment",
-      "paymentTerms": "Monthly",
+      "paymentTerms": "Annual",
       "cutoff": "2nd",
-      "amount": 1260,
+      "amount": 12600,
       "data": {
         "August": 1260,
         "September": 1260,
         "October": 1260,
         "November": 1260,
-        "December": 1200,
+        "December": 12600,
         "January": 1260,
         "February": 1260,
         "March": 1260,
@@ -2019,18 +2019,7 @@
         "May": 1260,
         "June": 1260,
         "July": 1260,
-        "January 2027": 1260,
-        "February 2027": 1260,
-        "March 2027": 1260,
-        "April 2027": 1260,
-        "May 2027": 1260,
-        "June 2027": 1260,
-        "July 2027": 1260,
-        "August 2027": 1260,
-        "September 2027": 1260,
-        "October 2027": 1260,
-        "November 2027": 1260,
-        "December 2027": 1260
+        "December 2027": 12600
       }
     },
     {
