@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-22T05:32:08.252Z",
+  "exportedAt": "2026-12-22T05:32:54.575Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -771,24 +771,13 @@
         "September": 109,
         "October": 109,
         "November": 109,
-        "December": 109,
-        "January 2027": 109,
-        "February 2027": 109,
-        "March 2027": 109,
-        "April 2027": 109,
-        "May 2027": 109,
-        "June 2027": 109,
-        "July 2027": 109,
-        "August 2027": 109,
-        "September 2027": 109,
-        "October 2027": 109,
-        "November 2027": 109,
-        "December 2027": 109
+        "December": 1150,
+        "December 2027": 1150
       },
       "cutoff": "2nd",
       "subtype": "Communication Channel",
-      "paymentTerms": "Monthly",
-      "amount": 109
+      "paymentTerms": "Annual",
+      "amount": 1150
     },
     {
       "id": 76,
@@ -4377,7 +4366,8 @@
     "December 2026_61_ut": true,
     "December 2026_422_ut": true,
     "December 2026_357_subs": true,
-    "December 2026_321_subs": true
+    "December 2026_321_subs": true,
+    "December 2026_75_subs": true
   },
   "comments": {
     "cmt_8_1st_June": "\"June 12 pick up\"",
