@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-28T07:38:33.588Z",
+  "exportedAt": "2026-12-28T07:44:59.183Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -2892,7 +2892,7 @@
       "date": "19",
       "data": {
         "October": 7418.23,
-        "December": 7418.23,
+        "December": 23,
         "November": 20104.17,
         "January 2027": 7418.23,
         "February 2027": 7418.23,
@@ -4380,7 +4380,8 @@
     "March 2027_10_2nd": true,
     "December 2026_436_debt2": true,
     "December 2026_435_debt2": true,
-    "December 2026_9_2nd": true
+    "December 2026_9_2nd": true,
+    "December 2026_407_2nd": true
   },
   "comments": {
     "cmt_8_1st_June": "\"June 12 pick up\"",
