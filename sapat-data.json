@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-28T07:50:05.657Z",
+  "exportedAt": "2026-12-28T07:53:53.962Z",
   "exportedBy": "SAPAT",
   "month": "December 2026",
   "data": [
@@ -3811,6 +3811,19 @@
       "data": {
         "December": 5000
       }
+    },
+    {
+      "id": 456,
+      "cat": "BASIC GOODS",
+      "item": "Ate Joy",
+      "channel": "GCash",
+      "cutoff": "2nd",
+      "ada": "No",
+      "subtype": "Clothing",
+      "date": "28",
+      "data": {
+        "December": 5634
+      }
     }
   ],
   "paid": {
@@ -4384,7 +4397,8 @@
     "December 2026_407_2nd": true,
     "December 2026_2_2nd": true,
     "December 2026_410_2nd": true,
-    "December 2026_3_2nd": true
+    "December 2026_3_2nd": true,
+    "December 2026_456_2nd": true
   },
   "comments": {
     "cmt_8_1st_June": "\"June 12 pick up\"",
@@ -4447,7 +4461,7 @@
     "exec-take_October 2026_2nd": "73170",
     "exec-take_December 2026_1st": "214538.65"
   },
-  "nextId": 456,
+  "nextId": 457,
   "ledger": {
     "29": {
       "ts": 1797320276455,
