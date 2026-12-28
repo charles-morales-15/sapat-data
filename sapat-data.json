@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-28T08:05:22.098Z",
+  "exportedAt": "2026-12-28T11:55:57.850Z",
   "exportedBy": "SAPAT",
   "month": "January 2027",
   "data": [
@@ -1475,7 +1475,7 @@
       "cutoff": "1st",
       "status": "On Time",
       "installments": 12,
-      "paid_inst": 7,
+      "paid_inst": 8,
       "balance": 272184.84,
       "minPayment": 23000,
       "data": {
@@ -4402,7 +4402,8 @@
     "December 2026_2_2nd": true,
     "December 2026_410_2nd": true,
     "December 2026_3_2nd": true,
-    "December 2026_456_2nd": true
+    "December 2026_456_2nd": true,
+    "January 2027_334_debt1": true
   },
   "comments": {
     "cmt_8_1st_June": "\"June 12 pick up\"",
