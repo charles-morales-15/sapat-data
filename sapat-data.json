@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-24T14:11:22.870Z",
+  "exportedAt": "2026-12-28T07:10:39.050Z",
   "exportedBy": "SAPAT",
   "month": "October 2026",
   "data": [
@@ -4439,6 +4439,7 @@
   },
   "settings": {
     "exec-take_December 2026_2nd": "439326.6",
+    "exec-take_October 2026_2nd": "73170",
     "exec-take_December 2026_1st": "214538.65"
   },
   "nextId": 456,
