@@ -1,9 +1,9 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-28T07:54:00.299Z",
+  "exportedAt": "2026-12-28T07:54:38.582Z",
   "exportedBy": "SAPAT",
-  "month": "December 2026",
+  "month": "January 2027",
   "data": [
     {
       "id": 1,
@@ -132,7 +132,6 @@
         "October": 6220.72,
         "November": 3457.13,
         "December": 2467.85,
-        "January 2027": 5000,
         "February 2027": 5000,
         "March 2027": 5000,
         "April 2027": 5000,
@@ -145,7 +144,10 @@
         "November 2027": 5000,
         "December 2027": 5000
       },
-      "subtype": "Food & Grocery"
+      "subtype": "Food & Grocery",
+      "_skip": [
+        "January 2027"
+      ]
     },
     {
       "id": 8,
@@ -1445,7 +1447,6 @@
         "August": 4000,
         "May": 4000,
         "October": 4000,
-        "January 2027": 4000,
         "February 2027": 4000,
         "March 2027": 4000,
         "April 2027": 4000,
@@ -1458,7 +1459,10 @@
         "November 2027": 4000,
         "December 2027": 4000
       },
-      "subtype": "Food & Grocery"
+      "subtype": "Food & Grocery",
+      "_skip": [
+        "January 2027"
+      ]
     },
     {
       "id": 334,
@@ -4463,6 +4467,15 @@
   },
   "nextId": 457,
   "ledger": {
+    "4": {
+      "ts": 1798444476073,
+      "all": false,
+      "end": null,
+      "skip": [
+        "January 2027"
+      ],
+      "item": "Meal Plan (Week 1)"
+    },
     "29": {
       "ts": 1797320276455,
       "all": false,
