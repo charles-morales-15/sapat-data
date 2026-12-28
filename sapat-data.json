@@ -1,7 +1,7 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-28T07:54:38.582Z",
+  "exportedAt": "2026-12-28T07:54:43.702Z",
   "exportedBy": "SAPAT",
   "month": "January 2027",
   "data": [
@@ -4517,6 +4517,15 @@
       "end": 10,
       "skip": [],
       "item": "Google AI Pro (5TB)"
+    },
+    "330": {
+      "ts": 1798444478613,
+      "all": false,
+      "end": null,
+      "skip": [
+        "January 2027"
+      ],
+      "item": "Meal Plan (Week 2)"
     },
     "335": {
       "ts": 1797320276455,
