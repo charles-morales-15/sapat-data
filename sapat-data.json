@@ -1,9 +1,9 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-28T11:55:57.850Z",
+  "exportedAt": "2026-12-29T10:08:07.775Z",
   "exportedBy": "SAPAT",
-  "month": "January 2027",
+  "month": "December 2026",
   "data": [
     {
       "id": 1,
@@ -2774,7 +2774,6 @@
       "cutoff": "2nd",
       "data": {
         "October": 6600,
-        "December": 6600,
         "January 2027": 6600,
         "February 2027": 6600,
         "March 2027": 6600,
@@ -2788,7 +2787,10 @@
         "November 2027": 6600,
         "December 2027": 6600,
         "November": 6600
-      }
+      },
+      "_skip": [
+        "December 2026"
+      ]
     },
     {
       "id": 402,
@@ -4688,6 +4690,15 @@
       "end": null,
       "skip": [],
       "item": "Cha Mendoza Batongbakal"
+    },
+    "400": {
+      "ts": 1798538885271,
+      "all": false,
+      "end": null,
+      "skip": [
+        "December 2026"
+      ],
+      "item": "St Peter"
     },
     "401": {
       "ts": 1797320515906,
