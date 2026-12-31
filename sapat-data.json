@@ -1,9 +1,9 @@
 {
   "version": 2,
   "schema": 3,
-  "exportedAt": "2026-12-29T10:09:17.937Z",
+  "exportedAt": "2026-12-31T16:32:54.676Z",
   "exportedBy": "SAPAT",
-  "month": "December 2026",
+  "month": "January 2027",
   "data": [
     {
       "id": 1,
@@ -2390,19 +2390,19 @@
       "id": 370,
       "cat": "SUBSCRIPTIONS",
       "item": "Amazon Prime Video",
-      "channel": "BPI",
-      "date": "30",
+      "channel": "Atome",
+      "date": "31",
       "ada": "No",
       "action": "Keep",
       "subtype": "Entertainment",
-      "paymentTerms": "Monthly",
+      "paymentTerms": "Annual",
       "cutoff": "2nd",
-      "amount": 149,
+      "amount": 1720.74,
       "data": {
         "September": 149,
         "October": 149,
         "November": 149,
-        "December": 149,
+        "December": 1720.74,
         "January": 149,
         "February": 149,
         "March": 149,
@@ -2411,18 +2411,7 @@
         "June": 149,
         "July": 149,
         "August": 149,
-        "January 2027": 149,
-        "February 2027": 149,
-        "March 2027": 149,
-        "April 2027": 149,
-        "May 2027": 149,
-        "June 2027": 149,
-        "July 2027": 149,
-        "August 2027": 149,
-        "September 2027": 149,
-        "October 2027": 149,
-        "November 2027": 149,
-        "December 2027": 149
+        "December 2027": 1720.74
       }
     },
     {
@@ -3830,6 +3819,23 @@
       "data": {
         "December": 5634
       }
+    },
+    {
+      "id": 457,
+      "cat": "SUBSCRIPTIONS",
+      "item": "Disney+",
+      "channel": "Paymaya",
+      "date": "31",
+      "ada": "No",
+      "action": "Keep",
+      "subtype": "Entertainment",
+      "paymentTerms": "Annual",
+      "cutoff": "2nd",
+      "amount": 4850,
+      "data": {
+        "December": 4850,
+        "December 2027": 4850
+      }
     }
   ],
   "paid": {
@@ -4409,8 +4415,9 @@
     "December 2026_427_ins": true,
     "December 2026_354_subs": true,
     "December 2026_324_subs": true,
-    "December 2026_370_subs": true,
-    "December 2026_76_subs": true
+    "December 2026_76_subs": true,
+    "December 2026_457_subs": true,
+    "December 2026_370_subs": true
   },
   "comments": {
     "cmt_8_1st_June": "\"June 12 pick up\"",
@@ -4473,7 +4480,7 @@
     "exec-take_October 2026_2nd": "73170",
     "exec-take_December 2026_1st": "214538.65"
   },
-  "nextId": 457,
+  "nextId": 458,
   "ledger": {
     "4": {
       "ts": 1798444476073,
